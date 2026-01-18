@@ -1,0 +1,2 @@
+[console_scripts]
+nlce = nlce.__main__:main

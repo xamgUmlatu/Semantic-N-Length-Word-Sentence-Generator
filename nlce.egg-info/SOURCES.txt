@@ -1,0 +1,16 @@
+MANIFEST.in
+README.md
+pyproject.toml
+nlce/__init__.py
+nlce/__main__.py
+nlce/engine.py
+nlce.egg-info/PKG-INFO
+nlce.egg-info/SOURCES.txt
+nlce.egg-info/dependency_links.txt
+nlce.egg-info/entry_points.txt
+nlce.egg-info/requires.txt
+nlce.egg-info/top_level.txt
+nlce/data/.gitkeep
+nlce/data/dictionary.db
+nlce/data/dictionary.json
+nlce/tests/test_engine.py
